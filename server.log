@@ -1,0 +1,212 @@
+::1 - - [25/Feb/2026 11:46:28] "GET / HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 11:46:28] "GET /style.css HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:46:28] "GET /assets/cali_product.svg HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 11:46:28] "GET /assets/profile.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:46:28] "GET /assets/kino_app_product.svg HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 11:46:28] "GET /assets/design_process.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:46:28] "GET /assets/cali_user_journey.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:46:28] "GET /script.js HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:46:28] "GET /assets/cali_paper_wireframe.jpg HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:46:28] "GET /assets/cali_digital_wireframe.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:46:28] "GET /assets/cali_hifi_mockup.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 11:46:28] "GET /assets/kino_user_journey.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 11:46:28] "GET /assets/kino_paper_wireframe.jpg HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:46:28] "GET /assets/kino_digital_wireframe.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:46:28] "GET /assets/kino_mockup_revised.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:46:28] code 404, message File not found
+::1 - - [25/Feb/2026 11:46:28] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 11:46:28] code 404, message File not found
+::1 - - [25/Feb/2026 11:46:28] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 11:46:28] code 404, message File not found
+::1 - - [25/Feb/2026 11:46:28] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 11:46:46] "HEAD / HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 11:47:51] "GET / HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 11:47:51] "GET /assets/kino_app_product.svg HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 11:47:51] "GET /style.css HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:47:51] "GET /assets/profile.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:47:51] "GET /assets/cali_product.svg HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:47:51] "GET /assets/design_process.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:47:51] "GET /assets/cali_user_journey.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:47:51] "GET /script.js HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:47:51] "GET /assets/cali_paper_wireframe.jpg HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:47:51] "GET /assets/cali_digital_wireframe.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:47:51] "GET /assets/cali_hifi_mockup.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:47:51] "GET /assets/kino_user_journey.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:47:51] "GET /assets/kino_digital_wireframe.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:47:51] "GET /assets/kino_paper_wireframe.jpg HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:47:51] "GET /assets/kino_mockup_revised.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:47:51] code 404, message File not found
+::1 - - [25/Feb/2026 11:47:51] code 404, message File not found
+::1 - - [25/Feb/2026 11:47:51] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 11:47:51] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 11:47:51] code 404, message File not found
+::1 - - [25/Feb/2026 11:47:51] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 11:50:05] "GET / HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:50:05] "GET /assets/kino_app_product.svg HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:50:05] code 404, message File not found
+::1 - - [25/Feb/2026 11:50:05] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 11:50:05] code 404, message File not found
+::1 - - [25/Feb/2026 11:50:05] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 11:50:05] code 404, message File not found
+::1 - - [25/Feb/2026 11:50:05] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 11:55:40] "GET / HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:55:40] "GET /assets/kino_app_product.svg HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:55:40] code 404, message File not found
+::1 - - [25/Feb/2026 11:55:40] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 11:55:40] code 404, message File not found
+::1 - - [25/Feb/2026 11:55:40] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 11:55:51] "GET / HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 11:55:51] code 404, message File not found
+::1 - - [25/Feb/2026 11:55:51] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 11:55:51] code 404, message File not found
+::1 - - [25/Feb/2026 11:55:51] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 11:56:00] "GET / HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:56:00] "GET /assets/kino_app_product.svg HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:56:00] code 404, message File not found
+::1 - - [25/Feb/2026 11:56:00] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 11:56:00] code 404, message File not found
+::1 - - [25/Feb/2026 11:56:00] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 11:58:12] "GET / HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:58:12] "GET /assets/kino_app_product.svg HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 11:58:12] code 404, message File not found
+::1 - - [25/Feb/2026 11:58:12] code 404, message File not found
+::1 - - [25/Feb/2026 11:58:12] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 11:58:12] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:00:03] "GET / HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:00:03] "GET /assets/kino_app_product.svg HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:00:03] code 404, message File not found
+::1 - - [25/Feb/2026 12:00:03] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:00:03] code 404, message File not found
+::1 - - [25/Feb/2026 12:00:03] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:01:41] "GET / HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:01:41] "GET /assets/kino_app_product.svg HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:01:41] code 404, message File not found
+::1 - - [25/Feb/2026 12:01:41] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:01:41] code 404, message File not found
+::1 - - [25/Feb/2026 12:01:41] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:01:46] "GET / HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:01:46] "GET /assets/kino_app_product.svg HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:01:46] code 404, message File not found
+::1 - - [25/Feb/2026 12:01:46] code 404, message File not found
+::1 - - [25/Feb/2026 12:01:46] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:01:46] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:02:06] "GET / HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:02:06] code 404, message File not found
+::1 - - [25/Feb/2026 12:02:06] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:02:06] code 404, message File not found
+::1 - - [25/Feb/2026 12:02:06] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:04:44] "GET /style.css?v=1772017484119 HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:06:15] "GET /style.css?v=1772017575317 HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:08:24] "GET / HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:08:24] "GET /assets/kino_app_product.svg HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:08:24] code 404, message File not found
+::1 - - [25/Feb/2026 12:08:24] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:08:24] code 404, message File not found
+::1 - - [25/Feb/2026 12:08:24] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:08:40] "GET / HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:08:40] "GET /style.css HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:08:40] "GET /assets/cali_product.svg HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:08:40] "GET /assets/profile.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:08:40] "GET /assets/design_process.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:08:40] "GET /assets/kino_app_product.svg HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:08:40] "GET /assets/cali_user_journey.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:08:40] "GET /script.js HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:08:40] "GET /assets/cali_paper_wireframe.jpg HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:08:40] "GET /assets/cali_digital_wireframe.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:08:40] "GET /assets/cali_hifi_mockup.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:08:40] "GET /assets/kino_user_journey.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:08:40] "GET /assets/kino_paper_wireframe.jpg HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:08:40] "GET /assets/kino_digital_wireframe.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:08:40] "GET /assets/kino_mockup_revised.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:08:40] code 404, message File not found
+::1 - - [25/Feb/2026 12:08:40] code 404, message File not found
+::1 - - [25/Feb/2026 12:08:40] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:08:40] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:08:41] code 404, message File not found
+::1 - - [25/Feb/2026 12:08:41] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:20:45] "GET / HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:20:45] "GET /assets/kino_app_product.svg HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:20:45] "GET /assets/kino_paper_wireframes.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:20:45] "GET /assets/kino_mockups.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:20:45] code 404, message File not found
+::1 - - [25/Feb/2026 12:20:45] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:20:45] code 404, message File not found
+::1 - - [25/Feb/2026 12:20:45] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:24:26] "GET / HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:24:26] "GET /style.css HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:24:26] "GET /assets/kino_app_product.svg HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:24:26] "GET /assets/kino_mockups.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:24:26] "GET /assets/kino_paper_wireframes.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:24:26] code 404, message File not found
+::1 - - [25/Feb/2026 12:24:26] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:24:26] code 404, message File not found
+::1 - - [25/Feb/2026 12:24:26] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:33:44] "GET / HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:33:44] "GET /assets/kino_app_product.svg HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:33:44] "GET /assets/kino_paper_wireframes.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:33:44] "GET /assets/kino_digital_wireframes.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:33:44] code 404, message File not found
+::1 - - [25/Feb/2026 12:33:44] code 404, message File not found
+::1 - - [25/Feb/2026 12:33:44] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:33:44] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:33:44] "GET /assets/kino_mockups.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:36:02] "GET / HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:36:02] "GET /style.css HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:36:02] "GET /assets/design_process.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:36:02] "GET /assets/profile.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:36:02] "GET /assets/cali_product.svg HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:36:02] "GET /assets/kino_app_product.svg HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:36:02] "GET /assets/cali_user_journey.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:36:02] "GET /script.js HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:36:02] "GET /assets/cali_paper_wireframe.jpg HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:36:02] "GET /assets/cali_digital_wireframe.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:36:02] "GET /assets/cali_hifi_mockup.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:36:02] "GET /assets/kino_user_journey.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:36:02] "GET /assets/kino_paper_wireframes.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:36:02] "GET /assets/kino_digital_wireframes.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:36:02] code 404, message File not found
+::1 - - [25/Feb/2026 12:36:02] "GET /assets/kino_mockups.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:36:02] code 404, message File not found
+::1 - - [25/Feb/2026 12:36:02] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:36:02] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:36:03] code 404, message File not found
+::1 - - [25/Feb/2026 12:36:03] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:53:32] "GET / HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:53:32] "GET /assets/kino_app_product.svg HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:53:32] "GET /assets/cali_digital_wireframes_v2.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:53:32] "GET /assets/cali_mockups_v2.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:53:32] "GET /assets/kino_digital_wireframes.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:53:32] "GET /assets/kino_paper_wireframes.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:53:32] "GET /assets/kino_mockups.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:53:32] code 404, message File not found
+::1 - - [25/Feb/2026 12:53:32] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:53:32] code 404, message File not found
+::1 - - [25/Feb/2026 12:53:32] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:54:02] "GET / HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:54:02] "GET /style.css HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:54:02] "GET /assets/profile.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:54:02] "GET /assets/cali_product.svg HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:54:02] "GET /script.js HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:54:02] "GET /assets/kino_app_product.svg HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:54:02] "GET /assets/design_process.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:54:02] "GET /assets/cali_user_journey.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:54:02] "GET /assets/cali_paper_wireframe.jpg HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:54:02] "GET /assets/cali_digital_wireframes_v2.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:54:02] "GET /assets/cali_mockups_v2.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:54:02] "GET /assets/kino_user_journey.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:54:02] "GET /assets/kino_paper_wireframes.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:54:02] "GET /assets/kino_digital_wireframes.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:54:02] "GET /assets/kino_mockups.png HTTP/1.1" 200 -
+::1 - - [25/Feb/2026 12:54:02] code 404, message File not found
+::1 - - [25/Feb/2026 12:54:02] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:54:02] code 404, message File not found
+::1 - - [25/Feb/2026 12:54:02] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:54:02] code 404, message File not found
+::1 - - [25/Feb/2026 12:54:02] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:55:19] "GET / HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:55:19] "GET /assets/cali_digital_wireframes_v2.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:55:19] "GET /assets/cali_mockups_v2.png HTTP/1.1" 304 -
+::1 - - [25/Feb/2026 12:55:19] code 404, message File not found
+::1 - - [25/Feb/2026 12:55:19] code 404, message File not found
+::1 - - [25/Feb/2026 12:55:19] "GET /assets/cali_prototype.mp4 HTTP/1.1" 404 -
+::1 - - [25/Feb/2026 12:55:19] "GET /assets/kino_prototype.mp4 HTTP/1.1" 404 -

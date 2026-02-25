@@ -1,0 +1,627 @@
+/* === Base Variables === */
+:root {
+    --bg-light: #F8F8FB;
+    /* Minimalist light grey background */
+    --text-dark: #1F1B24;
+    /* Very dark purple/black for text */
+    --text-muted: #5E5A66;
+    /* Greyish text for descriptions */
+
+    --brand-purple: #30024B;
+    /* Deep purple like VM */
+    --brand-purple-hover: #4A0E69;
+    /* Slightly lighter purple */
+
+    --card-bg-1: #EAE6EF;
+    /* Soft pastel greyish-purple */
+    --card-bg-2: #E6E2DF;
+    /* Soft pastel warm grey */
+
+    --font-heading: 'Montserrat', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+
+    --transition: all 0.3s ease-in-out;
+}
+
+/* === Reset & Global === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Typography base */
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading);
+    color: var(--text-dark);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* === Navigation === */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(248, 248, 251, 0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: var(--text-dark);
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 3rem;
+}
+
+.nav-item {
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: var(--text-dark);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.nav-item:hover {
+    color: var(--brand-purple);
+}
+
+/* === Single Page View System === */
+.view {
+    display: none;
+    opacity: 0;
+    animation: fadeIn 0.8s forwards ease;
+}
+
+.view-active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+main {
+    padding-top: 100px;
+    min-height: 90vh;
+}
+
+/* === Home Page: Hero Section === */
+.hero-home {
+    max-width: 1200px;
+    margin: 6rem auto;
+    padding: 0 4rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+}
+
+.hero-name {
+    font-size: 1rem;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+}
+
+.hero-role {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+}
+
+.hero-greeting {
+    font-size: 2.8rem;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 1.5rem;
+    line-height: 1.1;
+}
+
+.wave {
+    display: inline-block;
+    animation: wave-animation 2.5s infinite;
+    transform-origin: 70% 70%;
+}
+
+@keyframes wave-animation {
+    0% {
+        transform: rotate(0.0deg)
+    }
+
+    10% {
+        transform: rotate(14.0deg)
+    }
+
+    20% {
+        transform: rotate(-8.0deg)
+    }
+
+    30% {
+        transform: rotate(14.0deg)
+    }
+
+    40% {
+        transform: rotate(-4.0deg)
+    }
+
+    50% {
+        transform: rotate(10.0deg)
+    }
+
+    60% {
+        transform: rotate(0.0deg)
+    }
+
+    100% {
+        transform: rotate(0.0deg)
+    }
+}
+
+.hero-statement {
+    font-size: 1.4rem;
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--text-muted);
+}
+
+.hero-graphic {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.profile-pic {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    /* VM Style has a dotted path graphic behind the picture, 
+       we keep the minimal profile picture */
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+}
+
+
+/* === Home Page: Projects Section === */
+.projects-container {
+    max-width: 1200px;
+    margin: 0 auto 8rem;
+    padding: 0 4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 6rem;
+}
+
+.project-card {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 0;
+    align-items: center;
+    background-color: #F8F9FC;
+    /* Very subtle light background */
+    border-radius: 32px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.04);
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.08);
+}
+
+.reverse-card .project-card-image {
+    order: 2;
+}
+
+.project-card-image {
+    width: 100%;
+    height: 520px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem;
+    background-color: transparent !important;
+}
+
+.project-card-image img {
+    max-width: 440px;
+    max-height: 350px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.project-card:hover .project-card-image img {
+    transform: scale(1.04);
+}
+
+
+.project-card-content {
+    padding: 5rem;
+}
+
+.project-card-content h3 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    margin-bottom: 0.8rem;
+    color: #1A1A1A;
+}
+
+.project-cat {
+    font-family: var(--font-heading);
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    margin-bottom: 0.8rem;
+}
+
+.project-desc {
+    font-size: 1rem;
+    color: var(--text-muted);
+    margin-bottom: 1.8rem;
+    max-width: 400px;
+}
+
+.btn-primary {
+    background-color: var(--brand-purple);
+    color: white;
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
+    font-weight: 600;
+    border: none;
+    padding: 0.7rem 1.6rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn-primary:hover {
+    background-color: var(--brand-purple-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(48, 2, 75, 0.2);
+}
+
+
+/* === Case Study Full Page Styles === */
+.cs-hero {
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    margin-top: -100px;
+    padding-top: 100px;
+}
+
+.cs-hero-content h1 {
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 0.8rem;
+    letter-spacing: -1px;
+}
+
+.cs-hero-content p {
+    font-size: 1.1rem;
+    font-weight: 600;
+    opacity: 0.9;
+}
+
+.cs-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 6rem 2rem;
+}
+
+/* Two-column overview + constraints */
+.cs-grid-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 6rem;
+    margin-bottom: 8rem;
+}
+
+.cs-overview h2,
+.cs-constraints h2 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+}
+
+.cs-overview p {
+    font-size: 1rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+.constraint-item {
+    margin-bottom: 1.2rem;
+}
+
+.c-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+    margin-bottom: 0.2rem;
+}
+
+.c-value {
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+/* Centered Narrative Sections */
+.cs-section-centered {
+    max-width: 800px;
+    margin: 0 auto 6rem;
+    text-align: center;
+}
+
+.cs-section-centered h2 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin-bottom: 2rem;
+}
+
+.cs-section-centered p {
+    font-size: 1rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+/* Colored section for Problem Space */
+.cs-section-colored {
+    background-color: var(--brand-purple);
+    color: white;
+    padding: 3.5rem 3rem;
+    border-radius: 20px;
+    margin-bottom: 6rem;
+    text-align: left;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.cs-section-colored h2 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.cs-section-colored p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.cs-section-colored strong {
+    color: white;
+    font-weight: 700;
+}
+
+.cs-problem-cali {
+    background-color: #2D2A32;
+    /* Dark Anthracite that fits the Cali theme better than purple */
+}
+
+.cs-problem-kino {
+    background-color: #3B0910;
+    /* Deep Burgundy/Red that fits the Kino theme better than purple */
+}
+
+/* Full Width Images inside Case Study */
+.cs-image-full {
+    width: 100%;
+    background-color: transparent;
+    border-radius: 20px;
+    padding: 2rem 0;
+    margin-bottom: 6rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cs-image-full h2 {
+    font-size: 1.8rem;
+    margin-bottom: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.cs-image-full img {
+    border-radius: 12px;
+}
+
+/* Focused style for smaller images (e.g. digital wireframes) */
+.cs-image-small {
+    max-width: 800px;
+    margin: 0 auto 6rem;
+    background-color: transparent;
+    padding: 2rem 0;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.cs-image-small img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Even smaller style for mobile digital wireframes */
+.cs-image-tiny {
+    max-width: 500px;
+    margin: 0 auto 6rem;
+    background-color: transparent;
+    padding: 2rem 0;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.cs-image-tiny img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.kino-img-wrapper {
+    background-color: var(--card-bg-2);
+    /* Different bg for the mobile app section */
+}
+
+.mobile-render {
+    max-height: 600px;
+}
+
+.shadow-img {
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+}
+
+/* === Contact Section === */
+.cs-contact {
+    text-align: center;
+    max-width: 800px;
+    margin: 8rem auto 6rem;
+}
+
+.cs-contact h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    letter-spacing: -0.5px;
+}
+
+.cs-contact p {
+    font-size: 1rem;
+    color: var(--text-muted);
+    margin-bottom: 2.5rem;
+}
+
+.contact-email {
+    font-family: var(--font-body);
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--text-dark);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.contact-email:hover {
+    color: var(--brand-purple);
+}
+
+/* === Footer === */
+.site-footer {
+    text-align: center;
+    padding: 3rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    margin-top: 4rem;
+}
+
+.site-footer p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* === Responsive Details === */
+@media (max-width: 900px) {
+    .nav-container {
+        padding: 1.5rem 2rem;
+    }
+
+    .hero-home,
+    .project-card,
+    .cs-grid-top {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .reverse-card {
+        direction: ltr;
+    }
+
+    .hero-home {
+        text-align: center;
+        padding: 0 2rem;
+        margin: 4rem auto;
+    }
+
+    .hero-greeting {
+        font-size: 2.22rem;
+    }
+
+    .hero-statement {
+        font-size: 1.2rem;
+    }
+
+    .hero-graphic {
+        justify-content: center;
+    }
+
+    .project-card-image {
+        height: 350px;
+    }
+
+    .projects-container {
+        padding: 0 2rem;
+    }
+
+    .cs-hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .cs-image-full {
+        padding: 2rem;
+    }
+}

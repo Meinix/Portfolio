@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dieter Gerzen | UX/UI Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" onclick="navigate('home')">DG</a>
+            <ul class="nav-links">
+                <li><a href="#" onclick="navigate('home')" class="nav-item">HOME</a></li>
+                <li><a href="#projects" onclick="navigate('home')" class="nav-item">PROJEKTE</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="app-content">
+        <!-- HOME VIEW -->
+        <div id="view-home" class="view view-active">
+            <section class="hero-home">
+                <div class="hero-text">
+                    <p class="hero-name">Dieter Gerzen</p>
+                    <p class="hero-role">UX/UI Designer</p>
+                    <h1 class="hero-greeting">Hallo! <span class="wave">✌️</span></h1>
+                    <h2 class="hero-statement">Ich bin ein UX/UI Designer, der ästhetische und moderne digitale
+                        Erlebnisse gestaltet.</h2>
+                </div>
+                <div class="hero-graphic">
+                    <img src="assets/profile.png" alt="Dieter Gerzen" class="profile-pic">
+                </div>
+            </section>
+
+            <section class="projects-container" id="projects">
+                <!-- Project 1: CaliCore -->
+                <div class="project-card">
+                    <div class="project-card-image">
+                        <img src="assets/cali_product.svg" alt="CaliCore Shop">
+                    </div>
+                    <div class="project-card-content">
+                        <h3>CaliCore Online Shop</h3>
+                        <p class="project-cat">UX/UI Design</p>
+                        <p class="project-desc">E-Commerce-Plattform für professionelles Calisthenics-Equipment.</p>
+                        <button class="btn-primary" onclick="navigate('calisthenics')">Projekt ansehen</button>
+                    </div>
+                </div>
+
+                <!-- Project 2: Kino App -->
+                <div class="project-card reverse-card">
+                    <div class="project-card-image">
+                        <img src="assets/kino_app_product.svg" alt="Kino App" class="kino-mockup-img">
+                    </div>
+                    <div class="project-card-content">
+                        <h3>Kino Snack App</h3>
+                        <p class="project-cat">UX/UI Design</p>
+                        <p class="project-desc">Mobile App zur kontaktlosen Vorab-Bestellung von Kino-Snacks.</p>
+                        <button class="btn-primary" onclick="navigate('kino')">Projekt ansehen</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- CALISTHENICS CASE STUDY VIEW -->
+        <div id="view-calisthenics" class="view view-hidden">
+            <section class="cs-hero" style="background: linear-gradient(135deg, #FF6B35, #D14A1A);">
+                <div class="cs-hero-content">
+                    <h1>CaliCore Online Shop</h1>
+                    <p>UX/UI Design</p>
+                    <!-- <button class="btn-secondary">Prototyp ansehen</button> -->
+                </div>
+            </section>
+
+            <section class="cs-content">
+                <div class="cs-grid-top">
+                    <div class="cs-overview">
+                        <h2>Projektübersicht</h2>
+                        <p>Eine E-Commerce-Plattform für professionelles Calisthenics-Equipment mit intuitiver
+                            Produktsuche und nahtlosem Checkout-Prozess. Das Ziel war es, eine intuitive Plattform zu
+                            gestalten, die Nutzern ermöglicht, schnell das richtige Equipment zu finden, durch klare
+                            visuelle Hierarchie und effektive Filter.</p>
+                    </div>
+                    <div class="cs-constraints">
+                        <h2>Rahmenbedingungen</h2>
+                        <div class="constraint-item">
+                            <p class="c-label">Rolle</p>
+                            <p class="c-value">UX/UI Designer (Individuell)</p>
+                        </div>
+                        <div class="constraint-item">
+                            <p class="c-label">Verantwortlichkeiten</p>
+                            <p class="c-value">User Research, Wireframes, Visual Design, Usability Testing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cs-section-colored cs-problem-cali">
+                    <h2>Das Problem</h2>
+                    <p>Markus möchte <strong>effektiv zuhause trainieren</strong>, weil ihm für das Fitnessstudio die
+                        Zeit fehlt. Er interessiert sich für Calisthenics, ist aber <strong>unsicher, welches Equipment
+                            wirklich sinnvoll und langlebig ist</strong>. Er erwartet hochwertige Produkte, eine klare
+                        Struktur und einfache Erklärungen, damit er <strong>ohne Frustration starten</strong> kann.</p>
+                </div>
+
+                <div class="cs-image-full">
+                    <h2>Design Prozess Überblick</h2>
+                    <img src="assets/design_process.png" alt="Design Prozess Überblick" class="shadow-img">
+                </div>
+
+                <div class="cs-section-centered">
+                    <h2>User Journey Map</h2>
+                    <p>Durch die Erstellung von User-Journey-Maps wollte ich den Prozess veranschaulichen, wie Markus
+                        sich verhält, fühlt und denkt, während er seine Ziele erreicht, um Schmerzpunkte anzugehen oder
+                        Momente der Freude zu schaffen.</p>
+                </div>
+
+                <div class="cs-image-full">
+                    <img src="assets/cali_user_journey.png" alt="User Journey Map" class="shadow-img">
+                </div>
+
+                <div class="cs-section-centered">
+                    <h2>Papier Wireframes</h2>
+                    <p>Ich konzentrierte mich auf die Kernfunktionen, die während der Nutzerforschung identifiziert
+                        worden waren, und skizzierte die ersten Wireframes mit Stift und Papier.</p>
+                </div>
+
+                <div class="cs-image-full">
+                    <img src="assets/cali_paper_wireframe.jpg" alt="Papier Wireframes" class="shadow-img">
+                </div>
+
+                <div class="cs-section-centered">
+                    <h2>Digitale Wireframes</h2>
+                    <p>Mithilfe von Wireframes habe ich meine Ideen zunächst auf Papier skizziert und anschließend damit
+                        begonnen, Low-Fidelity-Wireframes zu erstellen. Nach dutzenden Iterationen sind dies die
+                        Entwürfe, die den User Flow am besten abbilden und die Bedürfnisse der Nutzer erfüllen.</p>
+                </div>
+
+                <div class="cs-image-small">
+                    <img src="assets/cali_digital_wireframes_v2.png" alt="Digitale Wireframes" class="shadow-img">
+                </div>
+
+                <div class="cs-section-centered">
+                    <h2>Usability Study: Erkenntnisse</h2>
+                    <p>Da ich nun die wichtigsten Erkenntnisse aus der Usability-Studie gewonnen habe, lassen Sie uns
+                        die Ergebnisse betrachten und die tatsächlichen Probleme definieren, die ein Designer lösen
+                        kann.</p>
+                    <p>Es fehlen essenzielle Filter-Optionen nach Kategorie, Preis und Bewertung. Nutzer haben
+                        Schwierigkeiten, in der großen Auswahl gezielt nach Anfänger-Equipment oder preiswerten Sets zu
+                        suchen, was zu einer schnellen Überforderung führt.</p>
+                </div>
+
+                <div class="cs-section-centered">
+                    <h2>Visual Design & Mockups</h2>
+                    <p>Nach der Fertigstellung des Low-Fidelity-Prototyps habe ich an den finalen Designs gearbeitet,
+                        mit dem Ziel, diese intuitiver und übersichtlicher zu gestalten. Als Hauptfarbschema habe ich
+                        ein kräftiges Orange kombiniert mit einem dunklen Anthrazitton gewählt, um die Energie und
+                        Dynamik des Sports mit einer hochwertigen, professionellen Ästhetik zu verbinden.</p>
+                </div>
+
+                <div class="cs-image-full">
+                    <img src="assets/cali_mockups_v2.png" alt="High Fidelity Mockups" class="shadow-img">
+                </div>
+
+                <div class="cs-section-centered">
+                    <h2>Der Prototyp</h2>
+                    <p>Hier ist ein Walkthrough des finalen High-Fidelity Prototypen. Du kannst auch den interaktiven
+                        Figma-Prototypen selbst ausprobieren.</p>
+
+                    <div class="prototype-video-container">
+                        <video class="prototype-video" autoplay loop muted playsinline>
+                            <!-- Füge einfach ein Video namens 'cali_prototype.mp4' in den assets Ordner ein! -->
+                            <source src="assets/cali_prototype.mp4" type="video/mp4">
+                            Dein Browser unterstützt kein Video.
+                        </video>
+                    </div>
+
+                    <a href="https://www.figma.com/proto/AjC4HPmC4ccklWjlOBh60U/Calisthenics?node-id=60-498&p=f&t=o6GnevYL8KOfOgNJ-0&scaling=min-zoom&content-scaling=fixed&page-id=60%3A497&starting-point-node-id=60%3A498"
+                        target="_blank" class="btn-primary prototype-btn">Zum Figma Prototyp (Desktop)</a>
+                </div>
+
+                <div class="cs-section-centered">
+                    <h2>Erkenntnisse</h2>
+                    <p>In dieser Studie wollte ich verstehen, welche allgemeinen Probleme Nutzer haben. Ich habe im
+                        Laufe des Designprozesses gelernt, wie stark eine gute User Experience darauf wirkt, wie sich
+                        Nutzer fühlen und wie sie Entscheidungen treffen. Zu den wichtigsten Dingen gehörten die
+                        Bedeutung von Einfachheit und die Berücksichtigung von Barrierefreiheit.</p>
+                </div>
+
+                <div class="cs-contact">
+                    <h2>Zusammenarbeiten?</h2>
+                    <p>Wenn dir gefällt, was du siehst, und du zusammenarbeiten möchtest, melde dich!</p>
+                    <a href="mailto:gerzen.dieter@web.de" class="contact-email">gerzen.dieter@web.de</a>
+                </div>
+            </section>
+        </div>
+
+        <!-- KINO APP CASE STUDY VIEW -->
+        <div id="view-kino" class="view view-hidden">
+            <section class="cs-hero" style="background: linear-gradient(135deg, #E50914, #9E060D);">
+                <div class="cs-hero-content">
+                    <h1>Kino Snack App</h1>
+                    <p>UX/UI Design</p>
+                </div>
+            </section>
+
+            <section class="cs-content">
+                <div class="cs-grid-top">
+                    <div class="cs-overview">
+                        <h2>Projektübersicht</h2>
+                        <p>Eine Kino Snack Bestell-App, die durch eine klare visuelle Hierarchie und einen schnellen
+                            Checkout-Prozess die Effizienz an der Theke steigert und die Kundenzufriedenheit erhöht.
+                            Nutzer sollen ihre Snacks vorab bestellen und per Abholung ohne Wartezeit erhalten.</p>
+                    </div>
+                    <div class="cs-constraints">
+                        <h2>Rahmenbedingungen</h2>
+                        <div class="constraint-item">
+                            <p class="c-label">Rolle</p>
+                            <p class="c-value">UX/UI Designer (Individuell)</p>
+                        </div>
+                        <div class="constraint-item">
+                            <p class="c-label">Verantwortlichkeiten</p>
+                            <p class="c-value">Problemdefinition, Wireframes, Prototyping, Usability Testing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cs-section-colored cs-problem-kino">
+                    <h2>Das Problem</h2>
+                    <p>Im Kino kommt es oft vor, dass man entweder auf <strong>Snacks verzichten</strong> muss oder den
+                        <strong>Anfang des Films verpasst</strong>.
+                        Lange Schlangen an den Theken und <strong>ineffiziente Bestellabläufe</strong> machen die
+                        Situation
+                        zusätzlich frustrierend. Bisher gab es <strong>keine digitale Alternative</strong>, was den
+                        Komfort für
+                        technikaffine Nutzer mindert.
+                    </p>
+                </div>
+
+                <div class="cs-image-full">
+                    <h2>Design Prozess Überblick</h2>
+                    <img src="assets/design_process.png" alt="Design Prozess Überblick" class="shadow-img">
+                </div>
+
+                <div class="cs-section-centered">
+                    <h2>User Journey Map</h2>
+                    <p>Durch die Erstellung von User-Journey-Maps wollte ich den Prozess veranschaulichen, wie Lukas
+                        sich verhält, fühlt und denkt, während er seine Ziele erreicht, um Schmerzpunkte anzugehen oder
+                        Momente der Freude zu schaffen.</p>
+                </div>
+
+                <div class="cs-image-full">
+                    <img src="assets/kino_user_journey.png" alt="User Journey Map" class="shadow-img">
+                </div>
+
+                <div class="cs-section-centered">
+                    <h2>Papier Wireframes</h2>
+                    <p>Ich konzentrierte mich auf die Kernfunktionen, die während der Nutzerforschung identifiziert
+                        worden waren, und skizzierte die ersten Wireframes mit Stift und Papier.</p>
+                </div>
+
+                <div class="cs-image-full">
+                    <img src="assets/kino_paper_wireframes.png" alt="Papier Wireframes" class="shadow-img">
+                </div>
+
+                <div class="cs-section-centered">
+                    <h2>Digitale Wireframes</h2>
+                    <p>Mithilfe von Wireframes habe ich meine Ideen zunächst auf Papier skizziert und anschließend damit
+                        begonnen, Low-Fidelity-Wireframes zu erstellen. Nach dutzenden Iterationen sind dies die
+                        Entwürfe, die den User Flow am besten abbilden und die Bedürfnisse der Nutzer erfüllen.</p>
+                </div>
+
+                <div class="cs-image-full">
+                    <img src="assets/kino_digital_wireframes.png" alt="Digitale Wireframes" class="shadow-img">
+                </div>
+
+                <div class="cs-section-centered">
+                    <h2>Die Usability Studie</h2>
+                    <p>Während der Usability-Studie stellte sich heraus, dass nach dem Klick auf ein Produkt unklar
+                        bleibt, ob die Auswahl erfolgreich war. Außerdem fehlten Informationen darüber, wo und wann
+                        Nutzer ihre Snacks im Kino abholen können. Zudem waren die Steuerungselemente (Mengenauswahl)
+                        für mobile Geräte zu klein dimensioniert.</p>
+                </div>
+
+                <div class="cs-section-centered">
+                    <h2>Visual Design & Mockups</h2>
+                    <p>Auf Grundlage der Erkenntnisse aus den Usability-Studien habe ich die Designänderungen umgesetzt,
+                        darunter ein übersichtliches Layout der Produkte und eine Visuelle Hierarchie.</p>
+                </div>
+
+                <div class="cs-image-small">
+                    <img src="assets/kino_mockups.png" alt="High Fidelity Mockups" class="shadow-img">
+                </div>
+
+                <div class="cs-section-centered">
+                    <h2>Der Prototyp</h2>
+                    <p>Hier ist ein Walkthrough des finalen High-Fidelity Prototypen auf einem mobilen Gerät. Du kannst
+                        auch den interaktiven Figma-Prototypen öffnen und selbst testen.</p>
+
+                    <div class="prototype-video-container mobile-video-container">
+                        <video class="prototype-video" autoplay loop muted playsinline>
+                            <!-- Füge einfach ein Video namens 'kino_prototype.mp4' in den assets Ordner ein! -->
+                            <source src="assets/kino_prototype.mp4" type="video/mp4">
+                            Dein Browser unterstützt kein Video.
+                        </video>
+                    </div>
+
+                    <a href="https://www.figma.com/proto/2xagW74HdfGlkY90wEhTFj/Kino-Snack-App?node-id=186-650&t=kLNhQGY1xIUQtiBN-1&scaling=scale-down&content-scaling=fixed&page-id=82%3A417&starting-point-node-id=186%3A650"
+                        target="_blank" class="btn-primary prototype-btn">Zum Figma Prototyp (Mobile)</a>
+                </div>
+
+                <div class="cs-section-centered">
+                    <h2>Fazit</h2>
+                    <p>Ich habe gelernt, dass selbst eine kleine Designänderung eine enorme Auswirkung auf das
+                        Nutzererlebnis haben kann. Die wichtigste Erkenntnis für mich ist, sich bei Designideen und
+                        Lösungen immer auf die wirklichen Bedürfnisse der Nutzer zu konzentrieren – eine App muss
+                        schneller und stressfreier sein als der traditionelle Weg.</p>
+                </div>
+
+                <div class="cs-contact">
+                    <h2>Zusammenarbeiten?</h2>
+                    <p>Wenn dir gefällt, was du siehst, und du zusammenarbeiten möchtest, melde dich!</p>
+                    <a href="mailto:gerzen.dieter@web.de" class="contact-email">gerzen.dieter@web.de</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Dieter Gerzen. Portfolio gestaltet mit Fokus auf Usability.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
